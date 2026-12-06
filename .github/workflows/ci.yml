@@ -7,7 +7,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
       - run: cd app && yarn install --frozen-lockfile
       - name: Third-party license compliance (C-107)
         run: cd app && npx tsx scripts/license-inventory.ts --check
@@ -24,6 +24,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
       - name: Block reintroduced simulated settlement (C-006)
         run: cd app && npx --yes tsx scripts/check-onchain-fakes.ts

@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
       # Regenerate the lockfile from package.json (no install, no scripts) so
       # the audit reflects the current manifest. --legacy-peer-deps matches how
       # the app is actually installed (a known upstream peer conflict).
